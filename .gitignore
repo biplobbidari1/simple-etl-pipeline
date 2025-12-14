@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Output files
+users_dev_output.json
+
+# Virtual env (if any)
+venv/
+.env
